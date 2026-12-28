@@ -14,3 +14,4 @@ function getWorkshops(): array
         ['code' => 'BKL03', 'title' => 'Bootstrap Responsif', 'hours' => 4, 'fee' => 45.50], 
     ]; 
 }
+

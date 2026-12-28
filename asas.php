@@ -4,7 +4,7 @@ $markah  = [78, 45, 90];                           // berindeks | indexed
 $pelajar = ['nama' => 'Aisyah', 'aktif' => true];  // bersekutu | associative 
  
 var_dump('5' == 5);     // true: nilai sahaja | value only 
-var_dump('5' == 5);    // false: nilai dan jenis | value and type 
+var_dump('5' === 5);    // false: nilai dan jenis | value and type 
  
 echo "<h1>Keputusan {$pelajar['nama']}</h1>"; 
 foreach ($markah as $i => $m) { 
@@ -19,7 +19,7 @@ function tambah(int $n, int $bonus = 5): int
 } 
  
 // Mengikut rujukan (&): pemboleh ubah asal berubah | By reference: the original changes 
-function naikkan(int $n, int $bonus = 5): void 
+function naikkan(int &$n, int $bonus = 5): void 
 { 
     $n += $bonus; 
 } 
