@@ -15,3 +15,15 @@ function getWorkshops(): array
     ]; 
 }
 
+/** Kira jumlah keseluruhan yuran */
+
+function totalFee(array $workshops) : float {
+    $total =0.0;
+
+    foreach ($workshops as $workshop) {
+        $total += $workshop['fee'];
+    }
+
+    return $total;
+}
+

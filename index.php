@@ -32,6 +32,9 @@ $workshops = getWorkshops();
                     <?php endforeach; ?> 
                 </tbody> 
             </table> 
+                         <p>
+                            <strong>Total Fee : <?= formatRinggit(totalFee($workshops)); ?> </strong>
+                        </p>
         </div> 
     </main> 
 </body> 
